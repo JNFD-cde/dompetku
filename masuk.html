@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-rUdVYUxz/Ukb1gFUl4OgNPdunFYvJJN2eKmMhi2ou30='; style-src 'unsafe-inline'; base-uri 'none'"><title>Dompetku</title><style>body{margin:0;min-height:100vh;display:grid;place-items:center;font:16px system-ui;color:#586860;background:#fff;text-align:center;padding:24px}</style></head><body><p id="t">Menyelesaikan proses masuk…</p><script>/* Menerima izin dari Google, meneruskannya ke aplikasi, lalu menutup diri. */
+(() => {
+  const h = new URLSearchParams(location.hash.slice(1)), d = { state: h.get('state') || '', token: h.get('access_token') || '', exp: +h.get('expires_in') || 3600, error: h.get('error') || '' };
+  history.replaceState(null, '', location.pathname);
+  if (!d.token && !d.error) d.error = 'kosong';
+  new BroadcastChannel('izin').postMessage(d);
+  if (window === top) { setTimeout(() => window.close(), 150); setTimeout(() => { document.getElementById('t').textContent = 'Selesai. Silakan kembali ke aplikasi.'; }, 900); }
+})();
+</script></body></html>

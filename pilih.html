@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="script-src 'self' 'sha256-Ov4fOUm9KKanomgamW9Cw2JsD83AiOLwznWIuijFpa8=' https://apis.google.com https://*.gstatic.com; base-uri 'none'; object-src 'none'"><title>Dompetku</title><style>body{margin:0;min-height:100vh;display:grid;place-items:center;font:16px system-ui;color:#586860;background:#fff;text-align:center;padding:24px}</style></head><body><p id="t">Membuka Google Drive…</p><script>/* Meminta pengguna memilih file bersama satu kali, sesuai ketentuan Google. */
+(() => {
+  const h = new URLSearchParams(location.hash.slice(1)), state = h.get('state'), kirim = d => { new BroadcastChannel('izin').postMessage({ state, ...d }); setTimeout(() => window.close(), 150); };
+  history.replaceState(null, '', location.pathname);
+  const s = document.createElement('script'); s.src = window.__PICKER || 'https://apis.google.com/js/api.js'; s.onerror = () => { document.getElementById('t').textContent = 'Google tidak dapat dibuka. Periksa koneksi internet.'; };
+  s.onload = () => gapi.load('picker', () => {
+    const v = new google.picker.DocsView(google.picker.ViewId.DOCS); v.setFileIds(h.get('file'));
+    new google.picker.PickerBuilder().addView(v).setOAuthToken(h.get('token')).setDeveloperKey(h.get('key')).setAppId(h.get('app')).setLocale('id').setTitle('Pilih file undangan')
+      .setCallback(r => { if (r.action === google.picker.Action.PICKED) kirim({ file: r.docs[0].id }); else if (r.action === google.picker.Action.CANCEL) kirim({ error: 'batal' }); }).build().setVisible(true);
+  });
+  document.head.append(s);
+})();
+</script></body></html>
