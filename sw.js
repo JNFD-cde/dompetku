@@ -1,10 +1,10 @@
 /* Menyimpan aplikasi di HP agar bisa dibuka tanpa internet. */
-const CACHE = 'dompet-v5.59';
+const CACHE = 'dompet-v5.60';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith('dompet-') && x !== CACHE).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
-  if (/\/(masuk|pilih)\.html$/.test(new URL(e.request.url).pathname)) return;
+  if (/\/(masuk|pilih)\.html$|\.apk$/.test(new URL(e.request.url).pathname)) return;
   if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin) return;
   // Berkas pembaca nota besar dan jarang berubah, jadi disimpan terpisah dan tidak diunduh ulang.
   if (/\/ocr-[a-z]+\.(js|json)$/.test(new URL(e.request.url).pathname)) return e.respondWith(caches.open('ocr-1').then(c => c.match(e.request).then(h => h || fetch(e.request).then(r => { if (r.ok) c.put(e.request, r.clone()); return r; }))));
