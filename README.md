@@ -1,22 +1,25 @@
 <div align="center">
 
-<img src="gambar/banner.png" alt="Dompetku: catat keuangan dan bagi tagihan dengan mudah">
+<img src="gambar-readme/sampul.png" alt="Dompetku: catat keuangan dan bagi tagihan dengan mudah">
 
 <br>
 
 Aplikasi pencatat keuangan dan split bill berbahasa Indonesia untuk Android.<br>
 Dapat digunakan tanpa internet, dan datanya tersimpan di Google Drive Anda sendiri.
 
-<a href="https://jnfd-cde.github.io/dompetku/"><img src="gambar/tombol-buka.png" height="46" alt="Buka Aplikasi"></a>
-<a href="https://github.com/JNFD-cde/dompetku/raw/main/Dompetku.apk"><img src="gambar/tombol-unduh.png" height="46" alt="Unduh APK"></a>
+<a href="https://jnfd-cde.github.io/dompetku/"><img src="gambar-readme/tombol-buka-aplikasi.png" height="46" alt="Buka Aplikasi"></a>
+<a href="https://github.com/JNFD-cde/dompetku/raw/main/Dompetku.apk"><img src="gambar-readme/tombol-unduh-apk.png" height="46" alt="Unduh APK"></a>
 
 </div>
+
+> [!WARNING]
+> **Dompetku masih dalam tahap pengembangan.** Tampilan dan fiturnya akan sering berubah, dan pembaruan akan sering muncul. Tekan **Perbarui** di Beranda untuk memakai versi terbaru. Catatan Anda tetap tersimpan.
 
 ## Fitur
 
 ### Pantau keuangan
 
-<img src="gambar/tampilan-beranda.png" width="310" align="right" alt="Halaman Beranda">
+<img src="gambar-readme/halaman-beranda.png" width="310" align="right" alt="Halaman Beranda">
 
 - Beberapa dompet sekaligus: tunai, bank, dan dompet digital
 - Grafik saldo, arus kas, dan pengeluaran
@@ -27,40 +30,61 @@ Dapat digunakan tanpa internet, dan datanya tersimpan di Google Drive Anda sendi
 
 ### Catat dengan cepat
 
-<img src="gambar/tampilan-catat.png" width="310" align="right" alt="Formulir transaksi yang terisi otomatis">
+<img src="gambar-readme/formulir-transaksi.png" width="310" align="right" alt="Formulir transaksi yang terisi otomatis">
 
 - Tulis atau ucapkan satu kalimat, formulir langsung terisi
-- Pindai nota dengan kamera, dibaca langsung di ponsel
 - Catat otomatis dari notifikasi bank, melalui aplikasi Android
 - Hitung nominal langsung di papan angka
 
 <br clear="both">
 
-### Bagi tagihan
+### Pindai nota
 
-<img src="gambar/tampilan-item.png" width="310" align="right" alt="Popup memilih item setiap orang">
+Tidak perlu mengetik isi nota satu per satu. Dompetku membaca tulisan pada foto nota (OCR), lalu mengisi item, harga, dan totalnya.
 
-- **Sama Rata:** total dibagi rata
-- **Per Item:** centang yang dibeli setiap orang
-- **Bagi Manual:** isi sendiri nominalnya
-- Biaya tambahan dan diskon ikut dihitung
+1. **Foto notanya.** Tekan **Pindai Nota** di Beranda, lalu ambil foto atau pilih dari galeri.
+2. **Periksa hasilnya.** Jumlah semua item dicocokkan dengan total pada nota. Jika berbeda, muncul tanda **Perlu Diperiksa**.
+3. **Simpan.** Tekan **Lanjutkan** untuk transaksi biasa, atau **Split Bill** untuk membaginya dengan teman.
 
-<br clear="both">
+<p align="center">
+<img src="gambar-readme/pindai-nota.png" width="310" alt="Halaman saat nota dipindai">
+<img src="gambar-readme/hasil-pindai.png" width="310" alt="Hasil pindai nota yang utuh">
+</p>
 
-### Lacak utang piutang
+Foto dibaca langsung di ponsel dan tidak dikirim ke layanan pembaca nota mana pun. Hasil terbaik didapat dari nota yang rata, terang, dan tidak buram.
 
-<img src="gambar/tampilan-detail.png" width="310" align="right" alt="Halaman detail split bill">
+### Bagi tagihan dengan split bill
 
-- Utang dan piutang dihitung otomatis dari setiap tagihan
-- Terlihat siapa yang sudah dan belum mengganti
-- Teman tidak harus memakai Dompetku
-- Teman yang memakainya dapat menerima tagihan bersama
+Catat satu tagihan, lalu tentukan bagian setiap orang. Teman tidak harus memakai Dompetku.
 
-<br clear="both">
+| Cara membagi | Cocok untuk | Cara kerja |
+|---|---|---|
+| **Sama Rata** | Patungan | Total dibagi rata ke semua peserta |
+| **Per Item** | Makan bersama, pesanan berbeda | Tekan nama, lalu centang item yang dibeli |
+| **Bagi Manual** | Pembagian khusus | Isi sendiri nominal setiap orang |
+
+<p align="center">
+<img src="gambar-readme/cara-membagi.png" width="310" alt="Formulir split bill dengan pilihan cara membagi">
+<img src="gambar-readme/pilih-item-split-bill.png" width="310" alt="Popup memilih item setiap orang">
+</p>
+
+- Satu item dapat dibagi beberapa orang, termasuk jumlahnya.
+- Biaya tambahan dan diskon ikut dihitung.
+- Utang dan piutang tercatat otomatis, dan terlihat siapa yang belum mengganti.
+- Teman yang memakai Dompetku dapat menerima tagihan yang sama di ponselnya.
+
+### Nota yang rapi dan lengkap
+
+Setiap transaksi dapat dibuka kembali dalam bentuk nota: item, jumlah, harga, dompet yang dipakai, dan waktunya. Pada nota split bill, tekan nama seseorang untuk melihat rincian belanjanya.
+
+<p align="center">
+<img src="gambar-readme/nota-split-bill.png" width="310" alt="Nota split bill yang utuh">
+<img src="gambar-readme/nota-transaksi.png" width="310" alt="Nota transaksi yang utuh">
+</p>
 
 ### Rencanakan pengeluaran
 
-<img src="gambar/tampilan-anggaran.png" width="310" align="right" alt="Halaman anggaran">
+<img src="gambar-readme/halaman-anggaran.png" width="310" align="right" alt="Halaman anggaran">
 
 - Batas belanja mingguan dan bulanan
 - Target tabungan dan pengingat tagihan rutin
@@ -70,7 +94,7 @@ Dapat digunakan tanpa internet, dan datanya tersimpan di Google Drive Anda sendi
 
 ### Nyaman dan aman
 
-<img src="gambar/tampilan-gelap.png" width="310" align="right" alt="Beranda dalam tema gelap">
+<img src="gambar-readme/beranda-tema-gelap.png" width="310" align="right" alt="Beranda dalam tema gelap">
 
 - Tema terang dan gelap
 - Kunci dengan PIN atau sidik jari
@@ -207,7 +231,8 @@ Dompetku adalah aplikasi web (PWA) yang dibuat dengan HTML, CSS, dan JavaScript 
 - `ocr/`: pembaca nota
 - `Dompetku.apk`: aplikasi Android
 - `privasi.html`: kebijakan privasi
-- `gambar/`: gambar untuk halaman ini
+- `ikon/`: logo aplikasi
+- `gambar-readme/`: gambar untuk halaman ini
 
 </details>
 
