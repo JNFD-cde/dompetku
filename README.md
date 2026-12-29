@@ -19,89 +19,70 @@ Dapat digunakan tanpa internet, dan datanya tersimpan di Google Drive Anda sendi
 
 ### Pantau keuangan
 
-<img src="gambar-readme/halaman-beranda.png" width="310" align="right" alt="Halaman Beranda">
+Lihat saldo semua dompet, arus kas, dan grafik pengeluaran dari Beranda. Susunan widgetnya dapat diatur sendiri.
 
-- Beberapa dompet sekaligus: tunai, bank, dan dompet digital
-- Grafik saldo, arus kas, dan pengeluaran
-- Widget yang susunannya dapat diatur sendiri
-- Pencarian menurut tanggal, dompet, kategori, dan label
-
-<br clear="both">
+<p align="center">
+<img src="gambar-readme/halaman-beranda.png" width="400" alt="Kartu dompet dan daftar dompet dalam satu layar">
+<img src="gambar-readme/grafik.png" width="400" alt="Grafik struktur pengeluaran dan arus kas">
+</p>
 
 ### Catat dengan cepat
 
-<img src="gambar-readme/formulir-transaksi.png" width="310" align="right" alt="Formulir transaksi yang terisi otomatis">
+Ucapkan atau tulis satu kalimat, lalu formulirnya terisi sendiri dan siap disimpan. Pada aplikasi Android, transaksi juga dapat dicatat dari notifikasi bank setelah Anda menyetujuinya.
 
-- Tulis atau ucapkan satu kalimat, formulir langsung terisi
-- Catat otomatis dari notifikasi bank, melalui aplikasi Android
-- Hitung nominal langsung di papan angka
-
-<br clear="both">
+<p align="center">
+<img src="gambar-readme/formulir-transaksi.png" width="400" alt="Ucapan Es kopi 15 ribu di Kopi Kulo menjadi transaksi">
+<img src="gambar-readme/notifikasi.png" width="400" alt="Notifikasi pembayaran bank menjadi transaksi">
+</p>
 
 ### Pindai nota
 
-Tidak perlu mengetik isi nota satu per satu. Dompetku membaca tulisan pada foto nota (OCR), lalu mengisi item, harga, dan totalnya.
-
-1. **Foto notanya.** Tekan **Pindai Nota** di Beranda, lalu ambil foto atau pilih dari galeri.
-2. **Periksa hasilnya.** Jumlah semua item dicocokkan dengan total pada nota. Jika berbeda, muncul tanda **Perlu Diperiksa**.
-3. **Simpan.** Tekan **Lanjutkan** untuk transaksi biasa, atau **Split Bill** untuk membaginya dengan teman.
+Dompetku membaca tulisan pada foto nota (OCR), lalu mengisi item, harga, dan totalnya. Foto dibaca langsung di ponsel, dan hasil terbaik didapat dari nota yang rata, terang, dan tidak buram.
 
 <p align="center">
-<img src="gambar-readme/pindai-nota.png" width="310" alt="Halaman saat nota dipindai">
-<img src="gambar-readme/hasil-pindai.png" width="310" alt="Hasil pindai nota yang utuh">
+<img src="gambar-readme/pindai-nota.png" width="400" alt="Foto nota yang sedang dipindai">
+<img src="gambar-readme/hasil-pindai.png" width="400" alt="Hasil pindai nota yang siap diperiksa">
 </p>
 
-Foto dibaca langsung di ponsel dan tidak dikirim ke layanan pembaca nota mana pun. Hasil terbaik didapat dari nota yang rata, terang, dan tidak buram.
+1. Tekan **Pindai Nota** di Beranda, lalu ambil foto atau pilih dari galeri.
+2. Periksa hasilnya. Tanda **Perlu Diperiksa** muncul jika jumlah item berbeda dengan total pada nota.
+3. Tekan **Lanjutkan** untuk transaksi biasa, atau **Split Bill** untuk membaginya.
 
-### Bagi tagihan dengan split bill
+### Bagi tagihan
 
-Catat satu tagihan, lalu tentukan bagian setiap orang. Teman tidak harus memakai Dompetku.
-
-| Cara membagi | Cocok untuk | Cara kerja |
-|---|---|---|
-| **Sama Rata** | Patungan | Total dibagi rata ke semua peserta |
-| **Per Item** | Makan bersama, pesanan berbeda | Tekan nama, lalu centang item yang dibeli |
-| **Bagi Manual** | Pembagian khusus | Isi sendiri nominal setiap orang |
+Catat satu tagihan, lalu tentukan bagian setiap orang. Biaya tambahan dan diskon ikut dihitung, dan teman tidak harus memakai Dompetku.
 
 <p align="center">
-<img src="gambar-readme/cara-membagi.png" width="310" alt="Formulir split bill dengan pilihan cara membagi">
-<img src="gambar-readme/pilih-item-split-bill.png" width="310" alt="Popup memilih item setiap orang">
+<img src="gambar-readme/cara-membagi.png" width="400" alt="Tiga cara membagi tagihan: Sama Rata, Per Item, dan Bagi Manual">
+<img src="gambar-readme/pilih-item-split-bill.png" width="400" alt="Memilih item yang dibeli setiap orang">
 </p>
 
-- Satu item dapat dibagi beberapa orang, termasuk jumlahnya.
-- Biaya tambahan dan diskon ikut dihitung.
-- Utang dan piutang tercatat otomatis, dan terlihat siapa yang belum mengganti.
-- Teman yang memakai Dompetku dapat menerima tagihan yang sama di ponselnya.
+### Simpan sebagai nota
 
-### Nota yang rapi dan lengkap
-
-Setiap transaksi dapat dibuka kembali dalam bentuk nota: item, jumlah, harga, dompet yang dipakai, dan waktunya. Pada nota split bill, tekan nama seseorang untuk melihat rincian belanjanya.
+Setiap transaksi dapat dibuka kembali dalam bentuk nota. Pada nota split bill, tekan nama seseorang untuk melihat rincian belanjanya.
 
 <p align="center">
-<img src="gambar-readme/nota-split-bill.png" width="310" alt="Nota split bill yang utuh">
-<img src="gambar-readme/nota-transaksi.png" width="310" alt="Nota transaksi yang utuh">
+<img src="gambar-readme/nota-split-bill.png" width="400" alt="Nota split bill">
+<img src="gambar-readme/nota-transaksi.png" width="400" alt="Nota transaksi">
 </p>
 
-### Rencanakan pengeluaran
+### Rencanakan dan ingat
 
-<img src="gambar-readme/halaman-anggaran.png" width="310" align="right" alt="Halaman anggaran">
+Atur batas belanja mingguan atau bulanan, target tabungan, dan pengingat tagihan rutin. Utang piutang dari split bill tercatat otomatis.
 
-- Batas belanja mingguan dan bulanan
-- Target tabungan dan pengingat tagihan rutin
-- Kelompok Must, Need, dan Want
-
-<br clear="both">
+<p align="center">
+<img src="gambar-readme/halaman-anggaran.png" width="400" alt="Batas anggaran dan target tabungan">
+<img src="gambar-readme/utang-piutang.png" width="400" alt="Daftar utang piutang yang belum lunas">
+</p>
 
 ### Nyaman dan aman
 
-<img src="gambar-readme/beranda-tema-gelap.png" width="310" align="right" alt="Beranda dalam tema gelap">
+Pilih tema terang atau gelap, sembunyikan saldo, dan kunci aplikasi dengan PIN atau sidik jari. Data dapat diekspor dan diimpor sebagai CSV, termasuk dari Wallet by BudgetBakers.
 
-- Tema terang dan gelap
-- Kunci dengan PIN atau sidik jari
-- Saldo dapat disembunyikan
-- Ekspor dan impor CSV, termasuk dari Wallet by BudgetBakers
-
-<br clear="both">
+<p align="center">
+<img src="gambar-readme/beranda-tema-gelap.png" width="400" alt="Grafik dalam tema terang dan gelap">
+<img src="gambar-readme/privasi.png" width="400" alt="Data tersimpan di ponsel dan Google Drive Anda">
+</p>
 
 <sub>Nama dan nominal pada gambar hanya contoh.</sub>
 
@@ -109,7 +90,7 @@ Setiap transaksi dapat dibuka kembali dalam bentuk nota: item, jumlah, harga, do
 
 1. **Pasang aplikasinya.** Unduh [Dompetku.apk](https://github.com/JNFD-cde/dompetku/raw/main/Dompetku.apk), buka berkasnya, lalu izinkan pemasangan.
 2. **Masuk dengan Google.** Setujui izin yang diminta agar catatan dapat disimpan di Drive Anda.
-3. **Tambahkan dompet** beserta saldo awalnya, lalu tekan **+** untuk mencatat transaksi pertama.
+3. **Tambahkan dompet** beserta saldonya, lalu tekan **+** untuk mencatat transaksi pertama.
 
 Membutuhkan Android 7.0 atau lebih baru dan Google Chrome.
 
