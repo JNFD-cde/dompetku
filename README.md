@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="tampilan.png" alt="Dompetku: catat keuangan dan bagi tagihan dengan mudah">
+<img src="gambar/banner.png" alt="Dompetku: catat keuangan dan bagi tagihan dengan mudah">
 
 <br>
 
 Aplikasi pencatat keuangan dan split bill berbahasa Indonesia untuk Android.<br>
 Dapat digunakan tanpa internet, dan datanya tersimpan di Google Drive Anda sendiri.
 
-<a href="https://jnfd-cde.github.io/dompetku/"><img src="tombol-buka.png" height="46" alt="Buka Aplikasi"></a>
-<a href="https://github.com/JNFD-cde/dompetku/raw/main/Dompetku.apk"><img src="tombol-unduh.png" height="46" alt="Unduh APK"></a>
+<a href="https://jnfd-cde.github.io/dompetku/"><img src="gambar/tombol-buka.png" height="46" alt="Buka Aplikasi"></a>
+<a href="https://github.com/JNFD-cde/dompetku/raw/main/Dompetku.apk"><img src="gambar/tombol-unduh.png" height="46" alt="Unduh APK"></a>
 
 </div>
 
@@ -16,7 +16,7 @@ Dapat digunakan tanpa internet, dan datanya tersimpan di Google Drive Anda sendi
 
 ### Pantau keuangan
 
-<img src="tampilan-beranda.png" width="310" align="right" alt="Halaman Beranda">
+<img src="gambar/tampilan-beranda.png" width="310" align="right" alt="Halaman Beranda">
 
 - Beberapa dompet sekaligus: tunai, bank, dan dompet digital
 - Grafik saldo, arus kas, dan pengeluaran
@@ -27,7 +27,7 @@ Dapat digunakan tanpa internet, dan datanya tersimpan di Google Drive Anda sendi
 
 ### Catat dengan cepat
 
-<img src="tampilan-catat.png" width="310" align="right" alt="Formulir transaksi yang terisi otomatis">
+<img src="gambar/tampilan-catat.png" width="310" align="right" alt="Formulir transaksi yang terisi otomatis">
 
 - Tulis atau ucapkan satu kalimat, formulir langsung terisi
 - Pindai nota dengan kamera, dibaca langsung di ponsel
@@ -38,7 +38,7 @@ Dapat digunakan tanpa internet, dan datanya tersimpan di Google Drive Anda sendi
 
 ### Bagi tagihan
 
-<img src="tampilan-item.png" width="310" align="right" alt="Popup memilih item setiap orang">
+<img src="gambar/tampilan-item.png" width="310" align="right" alt="Popup memilih item setiap orang">
 
 - **Sama Rata:** total dibagi rata
 - **Per Item:** centang yang dibeli setiap orang
@@ -49,7 +49,7 @@ Dapat digunakan tanpa internet, dan datanya tersimpan di Google Drive Anda sendi
 
 ### Lacak utang piutang
 
-<img src="tampilan-detail.png" width="310" align="right" alt="Halaman detail split bill">
+<img src="gambar/tampilan-detail.png" width="310" align="right" alt="Halaman detail split bill">
 
 - Utang dan piutang dihitung otomatis dari setiap tagihan
 - Terlihat siapa yang sudah dan belum mengganti
@@ -60,7 +60,7 @@ Dapat digunakan tanpa internet, dan datanya tersimpan di Google Drive Anda sendi
 
 ### Rencanakan pengeluaran
 
-<img src="tampilan-anggaran.png" width="310" align="right" alt="Halaman anggaran">
+<img src="gambar/tampilan-anggaran.png" width="310" align="right" alt="Halaman anggaran">
 
 - Batas belanja mingguan dan bulanan
 - Target tabungan dan pengingat tagihan rutin
@@ -70,7 +70,7 @@ Dapat digunakan tanpa internet, dan datanya tersimpan di Google Drive Anda sendi
 
 ### Nyaman dan aman
 
-<img src="tampilan-gelap.png" width="310" align="right" alt="Beranda dalam tema gelap">
+<img src="gambar/tampilan-gelap.png" width="310" align="right" alt="Beranda dalam tema gelap">
 
 - Tema terang dan gelap
 - Kunci dengan PIN atau sidik jari
@@ -204,9 +204,10 @@ Dompetku adalah aplikasi web (PWA) yang dibuat dengan HTML, CSS, dan JavaScript 
 - `sw.js`: penggunaan tanpa internet dan pembaruan versi
 - `manifest.webmanifest`: nama, warna, dan ikon aplikasi
 - `masuk.html`, `pilih.html`: masuk dengan Google dan pemilihan file bersama
-- `ocr-*`: pembaca nota
+- `ocr/`: pembaca nota
 - `Dompetku.apk`: aplikasi Android
 - `privasi.html`: kebijakan privasi
+- `gambar/`: gambar untuk halaman ini
 
 </details>
 
