@@ -1,5 +1,5 @@
 /* Menyimpan aplikasi di HP agar bisa dibuka tanpa internet. */
-const CACHE = 'dompet-v5.120.2';
+const CACHE = 'dompet-v5.121.0';
 const FILES = ['./', 'index.html', 'manifest.webmanifest'], IKON = ['ikon/logo-kecil.png', 'ikon/logo-besar.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' }))).then(() => Promise.all(IKON.map(f => c.add(f).catch(() => {}))))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith('dompet-') && x !== CACHE).map(x => caches.delete(x)))).then(() => self.clients.claim())));
